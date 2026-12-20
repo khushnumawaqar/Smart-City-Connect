@@ -8,7 +8,6 @@ SmartCityConnect is a Java console application for planning and managing a sampl
 ## City network graph
 The following graph is generated from the locations and roads stored in `data/city.txt`. Edge labels show road distances in kilometres. `H` means hospital and `N` means a normal location.
 
-![SmartCityConnect city graph](assets/city_graph.png)
 
 ## Project structure
 ```text
